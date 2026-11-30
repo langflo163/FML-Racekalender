@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-23",
+ "updated": "2026-11-30",
  "series": [
   {
    "id": "f1",
@@ -255,7 +255,10 @@
      "x": "alle Rennen"
     }
    ],
-   "dur": 0.75
+   "dur": 0.75,
+   "complete": [
+    2027
+   ]
   },
   {
    "id": "m2",
@@ -1915,8 +1918,7 @@
    "track": "Buriram",
    "country": "Thailand",
    "from": "2027-03-05",
-   "to": "2027-03-07",
-   "note": "vorläufiger Kalender"
+   "to": "2027-03-07"
   },
   {
    "s": "mgp",
@@ -1924,8 +1926,7 @@
    "track": "Lusail",
    "country": "Katar",
    "from": "2027-03-12",
-   "to": "2027-03-14",
-   "note": "vorläufiger Kalender"
+   "to": "2027-03-14"
   },
   {
    "s": "mgp",
@@ -1933,8 +1934,7 @@
    "track": "Goiânia",
    "country": "Brasilien",
    "from": "2027-04-02",
-   "to": "2027-04-04",
-   "note": "vorläufiger Kalender"
+   "to": "2027-04-04"
   },
   {
    "s": "mgp",
@@ -1943,7 +1943,6 @@
    "country": "Argentinien",
    "from": "2027-04-09",
    "to": "2027-04-11",
-   "note": "vorläufiger Kalender · Vertrag noch offen",
    "new": true
   },
   {
@@ -1952,8 +1951,7 @@
    "track": "Circuit of the Americas",
    "country": "USA",
    "from": "2027-04-23",
-   "to": "2027-04-25",
-   "note": "vorläufiger Kalender · Homologation offen"
+   "to": "2027-04-25"
   },
   {
    "s": "mgp",
@@ -1961,8 +1959,7 @@
    "track": "Jerez",
    "country": "Spanien",
    "from": "2027-05-07",
-   "to": "2027-05-09",
-   "note": "vorläufiger Kalender"
+   "to": "2027-05-09"
   },
   {
    "s": "mgp",
@@ -1970,8 +1967,7 @@
    "track": "Le Mans",
    "country": "Frankreich",
    "from": "2027-05-14",
-   "to": "2027-05-16",
-   "note": "vorläufiger Kalender"
+   "to": "2027-05-16"
   },
   {
    "s": "mgp",
@@ -1979,8 +1975,7 @@
    "track": "Mugello",
    "country": "Italien",
    "from": "2027-05-28",
-   "to": "2027-05-30",
-   "note": "vorläufiger Kalender"
+   "to": "2027-05-30"
   },
   {
    "s": "mgp",
@@ -1988,8 +1983,7 @@
    "track": "Barcelona",
    "country": "Spanien",
    "from": "2027-06-11",
-   "to": "2027-06-13",
-   "note": "vorläufiger Kalender"
+   "to": "2027-06-13"
   },
   {
    "s": "mgp",
@@ -1997,8 +1991,7 @@
    "track": "Assen",
    "country": "Niederlande",
    "from": "2027-06-25",
-   "to": "2027-06-27",
-   "note": "vorläufiger Kalender"
+   "to": "2027-06-27"
   },
   {
    "s": "mgp",
@@ -2006,8 +1999,7 @@
    "track": "Sachsenring",
    "country": "Deutschland",
    "from": "2027-07-09",
-   "to": "2027-07-11",
-   "note": "vorläufiger Kalender"
+   "to": "2027-07-11"
   },
   {
    "s": "mgp",
@@ -2015,8 +2007,7 @@
    "track": "Brno",
    "country": "Tschechien",
    "from": "2027-07-16",
-   "to": "2027-07-18",
-   "note": "vorläufiger Kalender"
+   "to": "2027-07-18"
   },
   {
    "s": "mgp",
@@ -2024,8 +2015,7 @@
    "track": "Silverstone",
    "country": "Großbritannien",
    "from": "2027-08-13",
-   "to": "2027-08-15",
-   "note": "vorläufiger Kalender"
+   "to": "2027-08-15"
   },
   {
    "s": "mgp",
@@ -2033,8 +2023,7 @@
    "track": "Red Bull Ring",
    "country": "Österreich",
    "from": "2027-08-27",
-   "to": "2027-08-29",
-   "note": "vorläufiger Kalender"
+   "to": "2027-08-29"
   },
   {
    "s": "mgp",
@@ -2042,8 +2031,7 @@
    "track": "Misano",
    "country": "Italien",
    "from": "2027-09-10",
-   "to": "2027-09-12",
-   "note": "vorläufiger Kalender"
+   "to": "2027-09-12"
   },
   {
    "s": "mgp",
@@ -2051,8 +2039,7 @@
    "track": "MotorLand Aragón",
    "country": "Spanien",
    "from": "2027-09-17",
-   "to": "2027-09-19",
-   "note": "vorläufiger Kalender"
+   "to": "2027-09-19"
   },
   {
    "s": "mgp",
@@ -2060,8 +2047,7 @@
    "track": "Portimão",
    "country": "Portugal",
    "from": "2027-10-01",
-   "to": "2027-10-03",
-   "note": "vorläufiger Kalender"
+   "to": "2027-10-03"
   },
   {
    "s": "mgp",
@@ -2069,8 +2055,7 @@
    "track": "Motegi",
    "country": "Japan",
    "from": "2027-10-15",
-   "to": "2027-10-17",
-   "note": "vorläufiger Kalender"
+   "to": "2027-10-17"
   },
   {
    "s": "mgp",
@@ -2078,8 +2063,7 @@
    "track": "Sepang",
    "country": "Malaysia",
    "from": "2027-10-22",
-   "to": "2027-10-24",
-   "note": "vorläufiger Kalender"
+   "to": "2027-10-24"
   },
   {
    "s": "mgp",
@@ -2087,8 +2071,7 @@
    "track": "Mandalika",
    "country": "Indonesien",
    "from": "2027-10-29",
-   "to": "2027-10-31",
-   "note": "vorläufiger Kalender"
+   "to": "2027-10-31"
   },
   {
    "s": "mgp",
@@ -2097,7 +2080,6 @@
    "country": "Australien",
    "from": "2027-11-12",
    "to": "2027-11-14",
-   "note": "vorläufiger Kalender · Vertrag noch offen",
    "new": true
   },
   {
@@ -2107,7 +2089,7 @@
    "country": "Spanien",
    "from": "2027-11-26",
    "to": "2027-11-28",
-   "note": "vorläufiger Kalender · Saisonfinale"
+   "note": "Saisonfinale"
   },
   {
    "s": "m2",

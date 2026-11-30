@@ -1,7 +1,7 @@
 {
  "f1": {
   "title": "Fahrer-WM 2026",
-  "asof": "nach GP Las Vegas (22.11.2026) · Sieger Max Verstappen · Antonelli Weltmeister · Quelle: crash.net, racefans.net",
+  "asof": "nach GP Katar (29.11.2026) · Sieger Kimi Antonelli · Antonelli Weltmeister · Quelle: crash.net",
   "tables": [
    {
     "name": null,
@@ -10,55 +10,55 @@
       1,
       "Kimi Antonelli",
       "Mercedes",
-      "402"
+      "427"
      ],
      [
       2,
       "Max Verstappen",
       "Red Bull Racing",
-      "304"
+      "316"
      ],
      [
       3,
-      "Lewis Hamilton",
-      "Ferrari",
-      "267"
+      "George Russell",
+      "Mercedes",
+      "282"
      ],
      [
       4,
-      "George Russell",
-      "Mercedes",
-      "264"
+      "Lewis Hamilton",
+      "Ferrari",
+      "275"
      ],
      [
       5,
       "Lando Norris",
       "McLaren",
-      "264"
+      "274"
      ],
      [
       6,
       "Charles Leclerc",
       "Ferrari",
-      "250"
+      "256"
      ],
      [
       7,
       "Oscar Piastri",
       "McLaren",
-      "167"
+      "182"
      ],
      [
       8,
       "Isack Hadjar",
       "Red Bull Racing",
-      "122"
+      "126"
      ],
      [
       9,
       "Liam Lawson",
       "Racing Bulls",
-      "89"
+      "91"
      ],
      [
       10,
@@ -88,7 +88,7 @@
       14,
       "Gabriel Bortoleto",
       "Audi",
-      "14"
+      "15"
      ],
      [
       15,
@@ -1202,7 +1202,7 @@
  },
  "mgp": {
   "title": "MotoGP-WM 2026",
-  "asof": "nach Sprint GP Valencia (28.11.2026) · Sieger Marco Bezzecchi · Marc Márquez Weltmeister · Quelle: mcnews.com.au",
+  "asof": "Endstand nach GP Valencia (29.11.2026) · Sieger Raúl Fernández · Marc Márquez Weltmeister · Quellen: crash.net, mcnews.com.au",
   "tables": [
    {
     "name": null,
@@ -1211,43 +1211,43 @@
       1,
       "Marc Márquez",
       "Ducati Lenovo",
-      "439"
+      "459"
      ],
      [
       2,
       "Marco Bezzecchi",
       "Aprilia Racing",
-      "406"
+      "419"
      ],
      [
       3,
       "Jorge Martín",
       "Aprilia Racing",
-      "405"
+      "416"
      ],
      [
       4,
       "Pedro Acosta",
       "Red Bull KTM",
-      "318"
+      "334"
      ],
      [
       5,
       "Ai Ogura",
       "Trackhouse Aprilia",
-      "315"
+      "325"
      ],
      [
       6,
       "Fabio Di Giannantonio",
       "VR46 Ducati",
-      "303"
+      "310"
      ],
      [
       7,
       "Raúl Fernández",
       "Trackhouse Aprilia",
-      "283"
+      "308"
      ],
      [
       8,
@@ -1265,13 +1265,13 @@
       10,
       "Enea Bastianini",
       "KTM Tech3",
-      "159"
+      "167"
      ],
      [
       11,
       "Fermín Aldeguer",
       "Gresini Ducati",
-      "139"
+      "148"
      ],
      [
       12,
@@ -1283,19 +1283,19 @@
       13,
       "Luca Marini",
       "Honda HRC",
-      "124"
+      "125"
      ],
      [
       14,
       "Fabio Quartararo",
       "Yamaha",
-      "85"
+      "87"
      ],
      [
       15,
       "Diogo Moreira",
       "LCR Honda",
-      "78"
+      "82"
      ],
      [
       16,
@@ -1307,19 +1307,19 @@
       17,
       "Johann Zarco",
       "LCR Honda",
-      "63"
+      "66"
      ],
      [
       18,
-      "Jack Miller",
-      "Pramac Yamaha",
-      "34"
+      "Joan Mir",
+      "Honda HRC",
+      "39"
      ],
      [
       19,
-      "Joan Mir",
-      "Honda HRC",
-      "33"
+      "Jack Miller",
+      "Pramac Yamaha",
+      "34"
      ],
      [
       20,
@@ -1349,7 +1349,7 @@
       24,
       "Pol Espargaró",
       "KTM Tech3",
-      "6"
+      "11"
      ],
      [
       25,
@@ -1387,7 +1387,7 @@
  },
  "m2": {
   "title": "Moto2-WM 2026",
-  "asof": "nach GP Portugal (22.11.2026) · Sieger Daniel Muñoz · Titel noch offen (González 4,5 Punkte vor Guevara) · Quelle: mcnews.com.au",
+  "asof": "Endstand nach GP Valencia (29.11.2026) · Sieger Senna Agius · Manuel González Weltmeister mit 0,5 Punkten Vorsprung (nach Strafen) · Quelle: mcnews.com.au",
   "tables": [
    {
     "name": null,
@@ -1396,13 +1396,13 @@
       1,
       "Manuel González",
       "Intact GP",
-      "286,5"
+      "302,5"
      ],
      [
       2,
       "Izan Guevara",
       "BLU CRU Pramac Yamaha",
-      "282"
+      "302"
      ],
      [
       3,
@@ -1426,61 +1426,61 @@
       6,
       "Senna Agius",
       "Intact GP",
-      "191"
+      "216"
      ],
      [
       7,
       "Filip Salač",
       "American Racing",
-      "162"
+      "170"
      ],
      [
       8,
+      "Celestino Vietti",
+      "SpeedRS",
+      "156"
+     ],
+     [
+      9,
       "Alonso López",
       "Italjet Gresini",
       "154,5"
      ],
      [
-      9,
-      "Celestino Vietti",
-      "SpeedRS",
-      "146"
-     ],
-     [
       10,
       "Daniel Muñoz",
       "Italtrans",
-      "122"
+      "131"
      ],
      [
       11,
       "Collin Veijer",
       "KTM Ajo",
-      "96,5"
+      "98,5"
      ],
      [
       12,
       "Álex Escrig",
       "KLINT",
-      "90"
+      "95"
      ],
      [
       13,
       "Tony Arbolino",
       "Fantic",
-      "82,5"
+      "88,5"
      ],
      [
       14,
       "Adrián Huertas",
       "Italtrans",
-      "64"
+      "75"
      ],
      [
       15,
       "Barry Baltus",
       "Fantic",
-      "61"
+      "68"
      ],
      [
       16,
@@ -1492,7 +1492,7 @@
       17,
       "Deniz Öncü",
       "Marc VDS",
-      "47,5"
+      "51,5"
      ],
      [
       18,
@@ -1504,19 +1504,19 @@
       19,
       "Luca Lunetta",
       "SpeedRS",
-      "27"
+      "40"
      ],
      [
       20,
-      "Ayumu Sasaki",
-      "RW Racing",
-      "26"
+      "Ángel Piqueras",
+      "QJMOTOR",
+      "27"
      ],
      [
       21,
-      "Ángel Piqueras",
-      "QJMOTOR",
-      "24"
+      "Ayumu Sasaki",
+      "RW Racing",
+      "26"
      ],
      [
       22,
@@ -1526,15 +1526,15 @@
      ],
      [
       23,
-      "Zonta van den Goorbergh",
-      "RW Racing",
-      "20"
+      "Arón Canet",
+      "Marc VDS",
+      "20,5"
      ],
      [
       24,
-      "Arón Canet",
-      "Marc VDS",
-      "19,5"
+      "Zonta van den Goorbergh",
+      "RW Racing",
+      "20"
      ],
      [
       25,
@@ -1553,14 +1553,26 @@
       "Mario Aji",
       "Honda Team Asia",
       "3"
+     ],
+     [
+      28,
+      "Xabi Zurutuza",
+      "–",
+      "1"
      ]
     ]
    }
-  ]
+  ],
+  "champion": {
+   "name": "Manuel González",
+   "title": "Moto2-Weltmeister 2026",
+   "team": "Intact GP",
+   "date": "2026-11-29"
+  }
  },
  "m3": {
   "title": "Moto3-WM 2026",
-  "asof": "nach GP Portugal (22.11.2026) · Sieger Máximo Quiles · Quiles Weltmeister · Quelle: mcnews.com.au",
+  "asof": "Endstand nach GP Valencia (29.11.2026) · Sieger David Almansa · Quiles Weltmeister · Quellen: crash.net (Top 4), mcnews.com.au",
   "tables": [
    {
     "name": null,
@@ -1569,67 +1581,67 @@
       1,
       "Máximo Quiles",
       "CFMOTO Aspar",
-      "417"
+      "433"
      ],
      [
       2,
       "David Almansa",
       "Intact GP",
-      "266"
+      "291"
      ],
      [
       3,
       "Álvaro Carpe",
       "KTM Ajo",
-      "224"
+      "244"
      ],
      [
       4,
       "Brian Uriarte",
       "KTM Ajo",
-      "217"
+      "230"
      ],
      [
       5,
       "Adrián Fernández",
       "Leopard",
-      "193"
+      "202"
      ],
      [
       6,
-      "Veda Pratama",
-      "Honda Team Asia",
-      "144"
+      "Marco Morelli",
+      "CFMOTO Aspar",
+      "151"
      ],
      [
       7,
-      "Marco Morelli",
-      "CFMOTO Aspar",
-      "141"
+      "Veda Pratama",
+      "Honda Team Asia",
+      "148"
      ],
      [
       8,
+      "Hakim Danish",
+      "MT Helmets-MSI",
+      "128"
+     ],
+     [
+      9,
       "Valentín Perrone",
       "KTM Tech3",
       "127"
      ],
      [
-      9,
-      "Hakim Danish",
-      "MT Helmets-MSI",
-      "125"
-     ],
-     [
       10,
       "Rico Salmela",
       "KTM Tech3",
-      "113"
+      "124"
      ],
      [
       11,
       "Matteo Bertelle",
       "LEVEL UP-MTA",
-      "103"
+      "105"
      ],
      [
       12,
@@ -1639,21 +1651,21 @@
      ],
      [
       13,
-      "Joel Kelso",
-      "GRYD",
-      "85"
+      "Adrián Cruces",
+      "CIP Green Power",
+      "91"
      ],
      [
       14,
-      "Adrián Cruces",
-      "CIP Green Power",
-      "84"
+      "Joel Esteban",
+      "LEVEL UP-MTA",
+      "89"
      ],
      [
       15,
-      "Joel Esteban",
-      "LEVEL UP-MTA",
-      "83"
+      "Joel Kelso",
+      "GRYD",
+      "85"
      ],
      [
       16,
@@ -1665,7 +1677,7 @@
       17,
       "Casey O'Gorman",
       "SIC58",
-      "68"
+      "73"
      ],
      [
       18,
@@ -1675,21 +1687,21 @@
      ],
      [
       19,
+      "Jesús Ríos",
+      "Snipers",
+      "57"
+     ],
+     [
+      20,
       "Ryusei Yamanaka",
       "MT Helmets-MSI",
       "53"
      ],
      [
-      20,
-      "Jesús Ríos",
-      "Snipers",
-      "49"
-     ],
-     [
       21,
       "Scott Ogden",
       "CIP Green Power",
-      "46"
+      "47"
      ],
      [
       22,
