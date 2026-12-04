@@ -111,6 +111,12 @@ Beide ändern nur `data/races.json` und `data/standings.json`. Bei neuen Serien/
 - Status für spätere Dashboard-Kachel: `/srv/heimserver/rennkalender/status.json` (letzter Post, nächster Termin, letzter Start), alle 10 min.
 - **App wird nicht mehr beworben** (Flo 14.11.): bleibt online (GitHub Pages), aber kein App-Link/-Hinweis mehr in Bildunterschriften, Bildern, Storys, Saisonkalender und Facebook. Profile (Insta-Bio, FB-Website, TikTok) passt Flo selbst an. Alter Info-Post (12.10., angepinnt) erwähnt die App noch → **neuer Info-Post** `posts/info-zeiten-2` (von Flo freigegeben) geht **So 15.11. 8:00** raus (bei Renntag 11:30) über `once` in `insta/config.json` (gate.py `once_due()`, erledigt → state.json `once_done`). Am 15.11. 8:00 gepostet; Flo hat ihn angepinnt und den alten gelöst (17.11.).
 
+## Stand 04.12.2026
+
+- **Keine leeren Posts** (Flo 04.12.): Wochen-Karussell, Wochen-Reel und Wochenend-Reel entfallen, wenn im Zeitraum keine Termine sind
+  (`period_empty()` in gate.py, zusätzlich Abbruch in make_post.py). Winterpause 2026/27: entfällt 7.12.–3.1. (Wochen) bzw. 11.12.–1.1. (Wochenend-Reels).
+  Weiter laufen Saisonkalender (So 20:00: MotoGP, Formel E, IMSA, DTM bereit), Bonus-Storys und „Heute live“ an Renntagen.
+
 ## Stand 21.11.2026
 
 - **FIA GT World Cup Macau** neu als Serie `macau` (Einzelevent, Flo: nur das GT3-Rennen, nicht der Formel-GP). Sender ORF Sport+ (mine) + Motorsport Television Deutschland (YouTube, Hinweis Flo).

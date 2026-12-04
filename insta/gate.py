@@ -32,6 +32,17 @@ def raceday():
     except Exception:
         return True
 
+def period_empty(m):
+    """Keine Termine in der Woche bzw. am Wochenende? (ohne Playwright)"""
+    try:
+        import sys
+        sys.path.insert(0, os.path.join(root, "insta"))
+        import make_post
+        slides, _ = make_post.build("week" if m == "weekreel" else m, now.date())
+        return len(slides) <= 1 and "Keine Rennen in diesem Zeitraum" in slides[0]
+    except Exception:
+        return False
+
 def once_due():
     """Einmalige Posts: config.json "once": [{"folder", "at", "at_raceday"?}] – fertiger Ordner wird zur Zeit gepostet.
     at_raceday = abweichende Uhrzeit, falls an dem Tag Rennen sind. Erledigte stehen in state.json "once_done"."""
@@ -84,6 +95,8 @@ elif cfg.get("enabled"):
             continue   # kein Renntag bzw. alle Sessions heute schon vorbei → nichts nachzuholen
         if m == "bonus" and done("story"):   # Renntag: schon „Heute live“ gepostet
             continue
+        if m in ("week", "weekreel", "weekend") and not done(m) and period_empty(m):
+            continue   # leere Woche/leeres Wochenende → kein Post (Flo 04.12.)
         if not done(m):
             mode = m; break
 out = out or f"posts/{d}-{mode}"

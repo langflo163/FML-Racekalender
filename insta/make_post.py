@@ -201,6 +201,7 @@ def build(mode, ref):
     return slides, caption
 
 LAST_ALT = []
+EMPTY_OK = False   # leere Wochen/Wochenenden nicht posten
 STORY_HOUR = 8   # Uhrzeit der Story (deutsche Zeit)
 
 # Instagram erlaubt seit Dez. 2025 max. 5 Hashtags: 2 große allgemeine + die 3 größten Serien im Post
@@ -328,6 +329,8 @@ if __name__ == "__main__":
     else:
         reel = mode == "weekreel"   # Montag-Reel: Wochenübersicht als Video
         slides, caption = build("week" if reel else mode, ref)
+        if not EMPTY_OK and len(slides) <= 1 and "Keine Rennen in diesem Zeitraum" in slides[0]:
+            print("Keine Rennen in diesem Zeitraum – kein Post (Flo 04.12.)"); sys.exit(0)
         render(slides, out)
         if LAST_ALT:
             with open(os.path.join(out, "alt.json"), "w", encoding="utf-8") as f:
