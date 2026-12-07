@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-07",
  "series": [
   {
    "id": "f1",
@@ -136,7 +136,10 @@
      "x": "Kommentarsprache nicht bestätigt"
     }
    ],
-   "dur": 4
+   "dur": 4,
+   "complete": [
+    2027
+   ]
   },
   {
    "id": "imsa",
@@ -280,7 +283,10 @@
      "k": "pay"
     }
    ],
-   "dur": 0.75
+   "dur": 0.75,
+   "complete": [
+    2027
+   ]
   },
   {
    "id": "m3",
@@ -302,7 +308,10 @@
      "k": "pay"
     }
    ],
-   "dur": 0.75
+   "dur": 0.75,
+   "complete": [
+    2027
+   ]
   },
   {
    "id": "sbk",
@@ -2207,8 +2216,7 @@
    "track": "Buriram",
    "country": "Thailand",
    "from": "2027-03-05",
-   "to": "2027-03-07",
-   "note": "vorläufiger Kalender"
+   "to": "2027-03-07"
   },
   {
    "s": "m2",
@@ -2216,8 +2224,7 @@
    "track": "Lusail",
    "country": "Katar",
    "from": "2027-03-12",
-   "to": "2027-03-14",
-   "note": "vorläufiger Kalender"
+   "to": "2027-03-14"
   },
   {
    "s": "m2",
@@ -2225,8 +2232,7 @@
    "track": "Goiânia",
    "country": "Brasilien",
    "from": "2027-04-02",
-   "to": "2027-04-04",
-   "note": "vorläufiger Kalender"
+   "to": "2027-04-04"
   },
   {
    "s": "m2",
@@ -2235,7 +2241,7 @@
    "country": "Argentinien",
    "from": "2027-04-09",
    "to": "2027-04-11",
-   "note": "vorläufiger Kalender · Vertrag noch offen"
+   "new": true
   },
   {
    "s": "m2",
@@ -2243,8 +2249,7 @@
    "track": "Circuit of the Americas",
    "country": "USA",
    "from": "2027-04-23",
-   "to": "2027-04-25",
-   "note": "vorläufiger Kalender · Homologation offen"
+   "to": "2027-04-25"
   },
   {
    "s": "m2",
@@ -2252,8 +2257,7 @@
    "track": "Jerez",
    "country": "Spanien",
    "from": "2027-05-07",
-   "to": "2027-05-09",
-   "note": "vorläufiger Kalender"
+   "to": "2027-05-09"
   },
   {
    "s": "m2",
@@ -2261,8 +2265,7 @@
    "track": "Le Mans",
    "country": "Frankreich",
    "from": "2027-05-14",
-   "to": "2027-05-16",
-   "note": "vorläufiger Kalender"
+   "to": "2027-05-16"
   },
   {
    "s": "m2",
@@ -2270,8 +2273,7 @@
    "track": "Mugello",
    "country": "Italien",
    "from": "2027-05-28",
-   "to": "2027-05-30",
-   "note": "vorläufiger Kalender"
+   "to": "2027-05-30"
   },
   {
    "s": "m2",
@@ -2279,8 +2281,7 @@
    "track": "Barcelona",
    "country": "Spanien",
    "from": "2027-06-11",
-   "to": "2027-06-13",
-   "note": "vorläufiger Kalender"
+   "to": "2027-06-13"
   },
   {
    "s": "m2",
@@ -2288,8 +2289,7 @@
    "track": "Assen",
    "country": "Niederlande",
    "from": "2027-06-25",
-   "to": "2027-06-27",
-   "note": "vorläufiger Kalender"
+   "to": "2027-06-27"
   },
   {
    "s": "m2",
@@ -2297,8 +2297,7 @@
    "track": "Sachsenring",
    "country": "Deutschland",
    "from": "2027-07-09",
-   "to": "2027-07-11",
-   "note": "vorläufiger Kalender"
+   "to": "2027-07-11"
   },
   {
    "s": "m2",
@@ -2306,8 +2305,7 @@
    "track": "Brno",
    "country": "Tschechien",
    "from": "2027-07-16",
-   "to": "2027-07-18",
-   "note": "vorläufiger Kalender"
+   "to": "2027-07-18"
   },
   {
    "s": "m2",
@@ -2315,8 +2313,7 @@
    "track": "Silverstone",
    "country": "Großbritannien",
    "from": "2027-08-13",
-   "to": "2027-08-15",
-   "note": "vorläufiger Kalender"
+   "to": "2027-08-15"
   },
   {
    "s": "m2",
@@ -2324,8 +2321,7 @@
    "track": "Red Bull Ring",
    "country": "Österreich",
    "from": "2027-08-27",
-   "to": "2027-08-29",
-   "note": "vorläufiger Kalender"
+   "to": "2027-08-29"
   },
   {
    "s": "m2",
@@ -2333,8 +2329,7 @@
    "track": "Misano",
    "country": "Italien",
    "from": "2027-09-10",
-   "to": "2027-09-12",
-   "note": "vorläufiger Kalender"
+   "to": "2027-09-12"
   },
   {
    "s": "m2",
@@ -2342,8 +2337,7 @@
    "track": "MotorLand Aragón",
    "country": "Spanien",
    "from": "2027-09-17",
-   "to": "2027-09-19",
-   "note": "vorläufiger Kalender"
+   "to": "2027-09-19"
   },
   {
    "s": "m2",
@@ -2351,8 +2345,7 @@
    "track": "Portimão",
    "country": "Portugal",
    "from": "2027-10-01",
-   "to": "2027-10-03",
-   "note": "vorläufiger Kalender"
+   "to": "2027-10-03"
   },
   {
    "s": "m2",
@@ -2360,8 +2353,7 @@
    "track": "Motegi",
    "country": "Japan",
    "from": "2027-10-15",
-   "to": "2027-10-17",
-   "note": "vorläufiger Kalender"
+   "to": "2027-10-17"
   },
   {
    "s": "m2",
@@ -2369,8 +2361,7 @@
    "track": "Sepang",
    "country": "Malaysia",
    "from": "2027-10-22",
-   "to": "2027-10-24",
-   "note": "vorläufiger Kalender"
+   "to": "2027-10-24"
   },
   {
    "s": "m2",
@@ -2378,8 +2369,7 @@
    "track": "Mandalika",
    "country": "Indonesien",
    "from": "2027-10-29",
-   "to": "2027-10-31",
-   "note": "vorläufiger Kalender"
+   "to": "2027-10-31"
   },
   {
    "s": "m2",
@@ -2388,7 +2378,7 @@
    "country": "Australien",
    "from": "2027-11-12",
    "to": "2027-11-14",
-   "note": "vorläufiger Kalender · Vertrag noch offen"
+   "new": true
   },
   {
    "s": "m2",
@@ -2397,7 +2387,7 @@
    "country": "Spanien",
    "from": "2027-11-26",
    "to": "2027-11-28",
-   "note": "vorläufiger Kalender · Saisonfinale"
+   "note": "Saisonfinale"
   },
   {
    "s": "m3",
@@ -2515,8 +2505,7 @@
    "track": "Buriram",
    "country": "Thailand",
    "from": "2027-03-05",
-   "to": "2027-03-07",
-   "note": "vorläufiger Kalender"
+   "to": "2027-03-07"
   },
   {
    "s": "m3",
@@ -2524,8 +2513,7 @@
    "track": "Lusail",
    "country": "Katar",
    "from": "2027-03-12",
-   "to": "2027-03-14",
-   "note": "vorläufiger Kalender"
+   "to": "2027-03-14"
   },
   {
    "s": "m3",
@@ -2533,8 +2521,7 @@
    "track": "Goiânia",
    "country": "Brasilien",
    "from": "2027-04-02",
-   "to": "2027-04-04",
-   "note": "vorläufiger Kalender"
+   "to": "2027-04-04"
   },
   {
    "s": "m3",
@@ -2543,7 +2530,7 @@
    "country": "Argentinien",
    "from": "2027-04-09",
    "to": "2027-04-11",
-   "note": "vorläufiger Kalender · Vertrag noch offen"
+   "new": true
   },
   {
    "s": "m3",
@@ -2551,8 +2538,7 @@
    "track": "Circuit of the Americas",
    "country": "USA",
    "from": "2027-04-23",
-   "to": "2027-04-25",
-   "note": "vorläufiger Kalender · Homologation offen"
+   "to": "2027-04-25"
   },
   {
    "s": "m3",
@@ -2560,8 +2546,7 @@
    "track": "Jerez",
    "country": "Spanien",
    "from": "2027-05-07",
-   "to": "2027-05-09",
-   "note": "vorläufiger Kalender"
+   "to": "2027-05-09"
   },
   {
    "s": "m3",
@@ -2569,8 +2554,7 @@
    "track": "Le Mans",
    "country": "Frankreich",
    "from": "2027-05-14",
-   "to": "2027-05-16",
-   "note": "vorläufiger Kalender"
+   "to": "2027-05-16"
   },
   {
    "s": "m3",
@@ -2578,8 +2562,7 @@
    "track": "Mugello",
    "country": "Italien",
    "from": "2027-05-28",
-   "to": "2027-05-30",
-   "note": "vorläufiger Kalender"
+   "to": "2027-05-30"
   },
   {
    "s": "m3",
@@ -2587,8 +2570,7 @@
    "track": "Barcelona",
    "country": "Spanien",
    "from": "2027-06-11",
-   "to": "2027-06-13",
-   "note": "vorläufiger Kalender"
+   "to": "2027-06-13"
   },
   {
    "s": "m3",
@@ -2596,8 +2578,7 @@
    "track": "Assen",
    "country": "Niederlande",
    "from": "2027-06-25",
-   "to": "2027-06-27",
-   "note": "vorläufiger Kalender"
+   "to": "2027-06-27"
   },
   {
    "s": "m3",
@@ -2605,8 +2586,7 @@
    "track": "Sachsenring",
    "country": "Deutschland",
    "from": "2027-07-09",
-   "to": "2027-07-11",
-   "note": "vorläufiger Kalender"
+   "to": "2027-07-11"
   },
   {
    "s": "m3",
@@ -2614,8 +2594,7 @@
    "track": "Brno",
    "country": "Tschechien",
    "from": "2027-07-16",
-   "to": "2027-07-18",
-   "note": "vorläufiger Kalender"
+   "to": "2027-07-18"
   },
   {
    "s": "m3",
@@ -2623,8 +2602,7 @@
    "track": "Silverstone",
    "country": "Großbritannien",
    "from": "2027-08-13",
-   "to": "2027-08-15",
-   "note": "vorläufiger Kalender"
+   "to": "2027-08-15"
   },
   {
    "s": "m3",
@@ -2632,8 +2610,7 @@
    "track": "Red Bull Ring",
    "country": "Österreich",
    "from": "2027-08-27",
-   "to": "2027-08-29",
-   "note": "vorläufiger Kalender"
+   "to": "2027-08-29"
   },
   {
    "s": "m3",
@@ -2641,8 +2618,7 @@
    "track": "Misano",
    "country": "Italien",
    "from": "2027-09-10",
-   "to": "2027-09-12",
-   "note": "vorläufiger Kalender"
+   "to": "2027-09-12"
   },
   {
    "s": "m3",
@@ -2650,8 +2626,7 @@
    "track": "MotorLand Aragón",
    "country": "Spanien",
    "from": "2027-09-17",
-   "to": "2027-09-19",
-   "note": "vorläufiger Kalender"
+   "to": "2027-09-19"
   },
   {
    "s": "m3",
@@ -2659,8 +2634,7 @@
    "track": "Portimão",
    "country": "Portugal",
    "from": "2027-10-01",
-   "to": "2027-10-03",
-   "note": "vorläufiger Kalender"
+   "to": "2027-10-03"
   },
   {
    "s": "m3",
@@ -2668,8 +2642,7 @@
    "track": "Motegi",
    "country": "Japan",
    "from": "2027-10-15",
-   "to": "2027-10-17",
-   "note": "vorläufiger Kalender"
+   "to": "2027-10-17"
   },
   {
    "s": "m3",
@@ -2677,8 +2650,7 @@
    "track": "Sepang",
    "country": "Malaysia",
    "from": "2027-10-22",
-   "to": "2027-10-24",
-   "note": "vorläufiger Kalender"
+   "to": "2027-10-24"
   },
   {
    "s": "m3",
@@ -2686,8 +2658,7 @@
    "track": "Mandalika",
    "country": "Indonesien",
    "from": "2027-10-29",
-   "to": "2027-10-31",
-   "note": "vorläufiger Kalender"
+   "to": "2027-10-31"
   },
   {
    "s": "m3",
@@ -2696,7 +2667,7 @@
    "country": "Australien",
    "from": "2027-11-12",
    "to": "2027-11-14",
-   "note": "vorläufiger Kalender · Vertrag noch offen"
+   "new": true
   },
   {
    "s": "m3",
@@ -2705,7 +2676,7 @@
    "country": "Spanien",
    "from": "2027-11-26",
    "to": "2027-11-28",
-   "note": "vorläufiger Kalender · Saisonfinale"
+   "note": "Saisonfinale"
   },
   {
    "s": "sbk",
